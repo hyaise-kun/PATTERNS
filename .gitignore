@@ -1,0 +1,6 @@
+# Ignore Windows executables
+*.exe
+
+# Ignore object/output files (optional but good)
+*.o
+*.out
